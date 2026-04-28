@@ -2,6 +2,23 @@
 ## Setup Guide & How to Get Your Free Anthropic API Key
 
 ---
+## 🚀 Features
+
+- Goal-based investment planning
+- Portfolio optimization using MPT
+- Risk simulation (market crash analysis)
+- SIP growth calculator
+- AI-powered financial suggestions
+- Portfolio rebalancing system
+
+ ## 📂 Project Structure
+
+aurum-ai/
+│── app.py  
+│── templates/  
+│── static/  
+│── requirements.txt  
+│── README.md  
 
 ## 🔑 STEP 1 — Get Your Free Anthropic API Key
 
