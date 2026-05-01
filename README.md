@@ -1,4 +1,18 @@
 # Aurum — AI-Powered Smart Investment Guide
+
+
+## 🌐 Live Demo
+
+🚀 Access the deployed application here:  
+https://aurum-ai-fl5w.onrender.com/
+
+This live version allows users to:
+- Optimize portfolios using Modern Portfolio Theory (MPT)
+- Analyze risk and expected returns
+- Simulate market scenarios
+- Get AI-powered financial insights
+
+- 
 ## Setup Guide & How to Get Your Free Anthropic API Key
 Aurum AI is an AI-powered financial planning and investment advisory system designed to simplify complex financial decisions for everyday users.
 
